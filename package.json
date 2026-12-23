@@ -1,0 +1,25 @@
+{
+  "name": "pi-trustchat",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TrustChat provider for Pi",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./src/index.ts"]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-ai": "*"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-ai": "1.6.0",
+    "@earendil-works/pi-coding-agent": "1.6.0",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
